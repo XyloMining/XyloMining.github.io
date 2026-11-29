@@ -1,5 +1,15 @@
 [
   {
+    "id": "yt-kbnkigFf6Ec",
+    "platform": "YouTube",
+    "title": "Weekly Recap: Anatomy of a Bitcoin Block",
+    "url": "https://www.youtube.com/watch?v=kbnkigFf6Ec",
+    "date": "2026-11-29T11:02:53+00:00",
+    "thumbnail": "https://i.ytimg.com/vi/kbnkigFf6Ec/hqdefault.jpg",
+    "views": 0,
+    "likes": 0
+  },
+  {
     "id": "yt-p9p6jaVuEvo",
     "platform": "YouTube",
     "title": "How to Read a Mining Spec in 3 Steps",
@@ -49,7 +59,7 @@
     "url": "https://www.youtube.com/watch?v=8QsjIZUDkGM",
     "date": "2026-11-24T11:03:33+00:00",
     "thumbnail": "https://i.ytimg.com/vi/8QsjIZUDkGM/hqdefault.jpg",
-    "views": 0,
+    "views": 2,
     "likes": 0,
     "comments": 0
   },
