@@ -1,5 +1,15 @@
 [
   {
+    "id": "yt-2i3ZW__dqaY",
+    "platform": "YouTube",
+    "title": "What Is a Merkle Root in Bitcoin?",
+    "url": "https://www.youtube.com/watch?v=2i3ZW__dqaY",
+    "date": "2026-11-30T11:04:05+00:00",
+    "thumbnail": "https://i.ytimg.com/vi/2i3ZW__dqaY/hqdefault.jpg",
+    "views": 0,
+    "likes": 0
+  },
+  {
     "id": "yt-kbnkigFf6Ec",
     "platform": "YouTube",
     "title": "Weekly Recap: Anatomy of a Bitcoin Block",
@@ -70,7 +80,7 @@
     "url": "https://www.youtube.com/watch?v=WR47Mt9frGQ",
     "date": "2026-11-23T11:03:44+00:00",
     "thumbnail": "https://i.ytimg.com/vi/WR47Mt9frGQ/hqdefault.jpg",
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0
   },
