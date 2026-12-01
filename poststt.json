@@ -1,13 +1,41 @@
 [
   {
+    "id": "ti-6b02a422cc364169c13aaf2c",
+    "platform": "TikTok",
+    "title": "Myth: Miners Can Fake Any Block Timestamp",
+    "url": "https://tiktok.com/@xylo_mining/video/7714289890292174132",
+    "date": "2026-12-01T11:00:00.000Z",
+    "thumbnail": "https://images.buffer.com/thumbnail/0F1tXGMoQI6RCgdEHiC5RpVrsY8phPsiEpm5wD74oWc?url=https%3A%2F%2Fraw.githubusercontent.com%2FXyloMining%2Fxylomining-shorts-media%2Fmain%2Fvideos%2F2026-12-01_2200_44.mp4",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "reach": 0
+  },
+  {
+    "id": "ti-6b02a420d5eabfb8cc91eb37",
+    "platform": "TikTok",
+    "title": "What Is a Merkle Root in Bitcoin?",
+    "url": "https://www.tiktok.com/@xylo_mining/video/7713918685551037703",
+    "date": "2026-11-30T11:00:00.000Z",
+    "thumbnail": "https://images.buffer.com/thumbnail/pG4bVzTJgLDfSgtl82sNTdoRQBi7M89XxLlGGQWwjP4?url=https%3A%2F%2Fraw.githubusercontent.com%2FXyloMining%2Fxylomining-shorts-media%2Fmain%2Fvideos%2F2026-11-30_2200_43.mp4",
+    "views": 91,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "reach": 0
+  },
+  {
     "id": "ti-6aff847300b0112893ae430a",
     "platform": "TikTok",
     "title": "Weekly Recap: Anatomy of a Bitcoin Block",
-    "url": "https://tiktok.com/@xylo_mining/video/7713546873709038900",
+    "url": "https://www.tiktok.com/@xylo_mining/video/7713546873709038900",
     "date": "2026-11-29T11:00:00.000Z",
     "thumbnail": "https://images.buffer.com/thumbnail/ICAAPVuYJezjSzuRQywXb-o6rmkzASkBA_v0kd-LFhk?url=https%3A%2F%2Fraw.githubusercontent.com%2FXyloMining%2Fxylomining-shorts-media%2Fmain%2Fvideos%2F2026-11-29_2200_42.mp4",
-    "views": 69,
-    "likes": 2,
+    "views": 240,
+    "likes": 4,
     "comments": 0,
     "shares": 0,
     "saves": 0,
@@ -17,7 +45,7 @@
     "id": "ti-6aff84718d2272fdf51a0cb6",
     "platform": "TikTok",
     "title": "How to Read a Mining Spec in 3 Steps",
-    "url": "https://tiktok.com/@xylo_mining/video/7713176167942982918",
+    "url": "https://www.tiktok.com/@xylo_mining/video/7713176167942982918",
     "date": "2026-11-28T11:00:00.000Z",
     "thumbnail": "https://images.buffer.com/thumbnail/m7MxcivavxmnozZo07_vOsSjZiQdw6XbdenENU1mnsc?url=https%3A%2F%2Fraw.githubusercontent.com%2FXyloMining%2Fxylomining-shorts-media%2Fmain%2Fvideos%2F2026-11-28_2200_41.mp4",
     "views": 79,
@@ -25,7 +53,7 @@
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "reach": 0
+    "reach": 79
   },
   {
     "id": "ti-6aff846fef915da8dbc9bdfe",
@@ -39,7 +67,7 @@
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "reach": 44
+    "reach": 144
   },
   {
     "id": "ti-6aff84588d2272fdf51a0280",
@@ -328,7 +356,7 @@
     "url": "https://www.tiktok.com/@xylo_mining/video/7705383263581244692",
     "date": "2026-11-07T11:00:00.000Z",
     "thumbnail": "https://images.buffer.com/thumbnail/tkgRpWajrSuQU3AfA0D6v120VialfR1YCtseKAL27MI?url=https%3A%2F%2Fraw.githubusercontent.com%2FXyloMining%2Fxylomining-shorts-media%2Fmain%2Fvideos%2F2026-11-07_1100_21.mp4",
-    "views": 98,
+    "views": 99,
     "likes": 3,
     "comments": 0,
     "shares": 0,
@@ -454,12 +482,12 @@
     "url": "https://www.tiktok.com/@xylo_mining/video/7702043174843288838",
     "date": "2026-10-29T11:00:00.000Z",
     "thumbnail": "https://images.buffer.com/thumbnail/KBmprmKjKuukamFXxiEGRuZ0g8d7GtIQQbDvGBgFRzQ?url=https%3A%2F%2Fraw.githubusercontent.com%2FXyloMining%2Fxylomining-shorts-media%2Fmain%2Fvideos%2F2026-10-29_1800_12.mp4",
-    "views": 144,
+    "views": 145,
     "likes": 2,
     "comments": 2,
     "shares": 0,
     "saves": 0,
-    "reach": 142
+    "reach": 145
   },
   {
     "id": "ti-6ad92fa49756ed1587ca0089",
@@ -482,12 +510,12 @@
     "url": "https://www.tiktok.com/@xylo_mining/video/7701301032780893458",
     "date": "2026-10-27T11:00:00.000Z",
     "thumbnail": "https://images.buffer.com/thumbnail/GnPbB5ESiC6BV7sV6sYUhWoCC2Iedc_4g6ef2MJbYhQ?url=https%3A%2F%2Fraw.githubusercontent.com%2FXyloMining%2Fxylomining-shorts-media%2Fmain%2Fpromo%2Fout%2Fwebsite-promo-v2%2Fvideo.mp4",
-    "views": 314,
+    "views": 316,
     "likes": 8,
     "comments": 2,
     "shares": 0,
     "saves": 0,
-    "reach": 297
+    "reach": 300
   },
   {
     "id": "ti-6ad92f9765ffc170d009a6f1",
