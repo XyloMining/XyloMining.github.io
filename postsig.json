@@ -1,11 +1,11 @@
 [
   {
-    "id": "in-6b02a423d5eabfb8cc91ebc4",
+    "id": "in-6b094a06049983dcfba5cef2",
     "platform": "Instagram",
-    "title": "Myth: Miners Can Fake Any Block Timestamp",
-    "url": "https://www.instagram.com/reel/DgZ1VGihEA4/",
-    "date": "2026-12-01T11:00:00.000Z",
-    "thumbnail": "https://images.buffer.com/thumbnail/0F1tXGMoQI6RCgdEHiC5RpVrsY8phPsiEpm5wD74oWc?url=https%3A%2F%2Fraw.githubusercontent.com%2FXyloMining%2Fxylomining-shorts-media%2Fmain%2Fvideos%2F2026-12-01_2200_44.mp4",
+    "title": "Bitcoin Mining After Subsidy: Fees Only",
+    "url": "https://www.instagram.com/reel/DgcZ_ZvBYcQ/",
+    "date": "2026-12-02T11:00:00.000Z",
+    "thumbnail": "https://images.buffer.com/thumbnail/LS_seCJtbErUk5l8IIJjjvenaun9HAFmb6WLV5bJL3k?url=https%3A%2F%2Fraw.githubusercontent.com%2FXyloMining%2Fxylomining-shorts-media%2Fmain%2Fvideos%2F2026-12-02_2200_45.mp4",
     "views": 0,
     "likes": 0,
     "comments": 0,
@@ -14,18 +14,46 @@
     "reach": 0
   },
   {
+    "id": "in-6b02a423d5eabfb8cc91ebc4",
+    "platform": "Instagram",
+    "title": "Myth: Miners Can Fake Any Block Timestamp",
+    "url": "https://www.instagram.com/reel/DgZ1VGihEA4/",
+    "date": "2026-12-01T11:00:00.000Z",
+    "thumbnail": "https://images.buffer.com/thumbnail/0F1tXGMoQI6RCgdEHiC5RpVrsY8phPsiEpm5wD74oWc?url=https%3A%2F%2Fraw.githubusercontent.com%2FXyloMining%2Fxylomining-shorts-media%2Fmain%2Fvideos%2F2026-12-01_2200_44.mp4",
+    "views": 40,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "reach": 37
+  },
+  {
+    "id": "in-6b0f1921ce9e0186daa5e623",
+    "platform": "Instagram",
+    "title": "Renting Bitcoin hashrate for 24 hours? Power Mining's own terms say the overwhelmingly likely outcome is no re",
+    "url": "https://www.instagram.com/p/DgZN5FBArG0/",
+    "date": "2026-12-01T05:21:45.000Z",
+    "thumbnail": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ad38249b692c4ab06ad53ec/6ad3cd59778b240e2f3e1aff/6b0f1921ce9e0186daa5e623_thumbnail.jpg",
+    "views": 1,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "reach": 1
+  },
+  {
     "id": "in-6b02a421d5eabfb8cc91eb68",
     "platform": "Instagram",
     "title": "What Is a Merkle Root in Bitcoin?",
     "url": "https://www.instagram.com/reel/DgXQWIHh5D9/",
     "date": "2026-11-30T11:00:00.000Z",
     "thumbnail": "https://images.buffer.com/thumbnail/pG4bVzTJgLDfSgtl82sNTdoRQBi7M89XxLlGGQWwjP4?url=https%3A%2F%2Fraw.githubusercontent.com%2FXyloMining%2Fxylomining-shorts-media%2Fmain%2Fvideos%2F2026-11-30_2200_43.mp4",
-    "views": 23,
+    "views": 31,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "reach": 21
+    "reach": 27
   },
   {
     "id": "in-6aff84741a1724ac8f59c59d",
