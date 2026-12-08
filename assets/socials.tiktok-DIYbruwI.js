@@ -1,0 +1,1 @@
+import{i as e}from"./site-DY7myAXt.js";import{t}from"./PlatformFeed-Cmey0qbr.js";var n=e(),r=()=>(0,n.jsx)(t,{platform:`TikTok`});export{r as component};
