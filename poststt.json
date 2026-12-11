@@ -1,13 +1,41 @@
 [
   {
+    "id": "ti-6b1707deecfdc19052e8a479",
+    "platform": "TikTok",
+    "title": "The Miner Who Skipped a 12.5 BTC Reward",
+    "url": "https://tiktok.com/@xylo_mining/video/7718000464276524294",
+    "date": "2026-12-11T11:00:00.000Z",
+    "thumbnail": "https://images.buffer.com/thumbnail/HkP7CsbaeMzQBII5EhVcrCmV7vRIv9KGst_o02Dgm5U?url=https%3A%2F%2Fraw.githubusercontent.com%2FXyloMining%2Fxylomining-shorts-media%2Fmain%2Fvideos%2F2026-12-11_2200_54.mp4",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "reach": 0
+  },
+  {
+    "id": "ti-6b1a70a91c984e8abe1866bb",
+    "platform": "TikTok",
+    "title": "Honeygain vs GoMining vs GPU Mining: My Real Numbers After a Month",
+    "url": "https://tiktok.com/@xylo_mining/video/7717767983958904085",
+    "date": "2026-12-10T20:00:00.000Z",
+    "thumbnail": "https://images.buffer.com/thumbnail/mcjkcOxm9kqfFIGtjanxyh8SNWTlatAnElC3iEeUYYo?url=https%3A%2F%2Fraw.githubusercontent.com%2FXyloMining%2Fxylomining-shorts-media%2Fmain%2Fvideos%2Flongform_2026-12-11_0700_honeygain-vs-gomining-vs-gpu.mp4",
+    "views": 87,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "reach": 0
+  },
+  {
     "id": "ti-6b1707ddcc9a540686ef2b9e",
     "platform": "TikTok",
     "title": "How GoMining Digital Miner Rewards Are Credited",
     "url": "https://tiktok.com/@xylo_mining/video/7717629332235111701",
     "date": "2026-12-10T11:00:00.000Z",
     "thumbnail": "https://images.buffer.com/thumbnail/8ENf6FscQDeFCMCx-fD-MH3heQ_OGzMCO4SFxzTkKiw?url=https%3A%2F%2Fraw.githubusercontent.com%2FXyloMining%2Fxylomining-shorts-media%2Fmain%2Fvideos%2F2026-12-10_2200_53.mp4",
-    "views": 0,
-    "likes": 0,
+    "views": 53,
+    "likes": 1,
     "comments": 0,
     "shares": 0,
     "saves": 0,
@@ -53,7 +81,7 @@
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "reach": 0
+    "reach": 52
   },
   {
     "id": "ti-6b094a0d658222306cfc00e6",
@@ -146,7 +174,7 @@
     "url": "https://www.tiktok.com/@xylo_mining/video/7714204061192473876",
     "date": "2026-12-01T05:31:45.000Z",
     "thumbnail": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ad38249b692c4ab06ad53ec/6ad3833b778b240e2f3a0347/6b12f0aa8a3e9102ce1a82e3_thumbnail.webp",
-    "views": 113,
+    "views": 114,
     "likes": 0,
     "comments": 0,
     "shares": 0,

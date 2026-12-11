@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T23:07:08.335Z",
+  "updated": "2026-12-11T11:58:16.718Z",
   "platforms": [
     {
       "platform": "YouTube",
@@ -7,23 +7,23 @@
       "followers": 2,
       "views": 512,
       "likes": null,
-      "videos": 58
+      "videos": 60
     },
     {
       "platform": "TikTok",
       "handle": "@xylo_mining",
       "followers": 3,
-      "views": 6815,
-      "likes": 88,
-      "videos": 59
+      "views": 6956,
+      "likes": 90,
+      "videos": 61
     },
     {
       "platform": "Instagram",
       "handle": "@xylo_mining",
       "followers": 4,
-      "views": 1878,
+      "views": 1885,
       "likes": 4,
-      "videos": 59
+      "videos": 61
     },
     {
       "platform": "Reddit",

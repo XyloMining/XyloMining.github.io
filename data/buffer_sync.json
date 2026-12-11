@@ -1,15 +1,15 @@
 {
   "ok": true,
-  "fetched": 120,
-  "kept": 118,
+  "fetched": 124,
+  "kept": 122,
   "thumbnails": true,
   "instagram": {
-    "posts": 59,
-    "views": 1878
+    "posts": 61,
+    "views": 1885
   },
   "tiktok": {
-    "posts": 59,
-    "views": 6815
+    "posts": 61,
+    "views": 6956
   },
-  "ranAt": "2026-12-10T11:11:06+00:00"
+  "ranAt": "2026-12-11T11:58:16+00:00"
 }
