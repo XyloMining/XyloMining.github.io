@@ -17,5 +17,13 @@
     "thumbnail": "https://cdn-images-1.medium.com/max/1024/1*prkFoiGcrnFPuM-eaPhlDQ.jpeg",
     "date": "2026-05-23T06:19:21.000Z",
     "subtitle": "An honest review from an everyday Australian investor"
+  },
+  {
+    "title": "Honeygain vs GoMining vs GPU Mining: What Each Actually Earned Me",
+    "url": "https://xylomining.github.io/honeygain-vs-gomining-vs-gpu-mining/",
+    "thumbnail": "/writeup-honeygain-gomining-gpu.jpg",
+    "date": "2026-12-10T00:00:00.000Z",
+    "subtitle": "My own app exports, side by side, with the costs counted. Not typical results, and yours can be lower.",
+    "internal": true
   }
 ]
