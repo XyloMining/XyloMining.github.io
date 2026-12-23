@@ -1,5 +1,15 @@
 [
   {
+    "id": "yt-0AqUtk4kTVI",
+    "platform": "YouTube",
+    "title": "Myth: All 21 Million Bitcoin Can Be Mined",
+    "url": "https://www.youtube.com/watch?v=0AqUtk4kTVI",
+    "date": "2026-12-23T11:05:06+00:00",
+    "thumbnail": "https://i.ytimg.com/vi/0AqUtk4kTVI/hqdefault.jpg",
+    "views": 0,
+    "likes": 0
+  },
+  {
     "id": "yt-TW80vvTtxPw",
     "platform": "YouTube",
     "title": "5 Bitcoin Gift Ideas (From Lottery Miners to Sats)",
@@ -48,7 +58,7 @@
     "url": "https://www.youtube.com/watch?v=HYtkf29jbTE",
     "date": "2026-12-17T11:04:48+00:00",
     "thumbnail": "https://i.ytimg.com/vi/HYtkf29jbTE/hqdefault.jpg",
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0
   },
@@ -70,7 +80,7 @@
     "url": "https://www.youtube.com/watch?v=b8oxX-Zs3LM",
     "date": "2026-12-15T11:03:45+00:00",
     "thumbnail": "https://i.ytimg.com/vi/b8oxX-Zs3LM/hqdefault.jpg",
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0
   },
@@ -125,7 +135,7 @@
     "url": "https://www.youtube.com/watch?v=5FryGCvn82Q",
     "date": "2026-12-10T20:00:26+00:00",
     "thumbnail": "https://i.ytimg.com/vi/5FryGCvn82Q/hqdefault.jpg",
-    "views": 18,
+    "views": 19,
     "likes": 1,
     "comments": 0
   },
