@@ -18,7 +18,7 @@ DRY="${DRY_RUN:-0}"
 
 # Files this repo owns: the scheduled jobs and the daily update write them, and sitemap.xml is hand-edited here.
 # The build must never overwrite them.
-KEEP=(articles.json prices.json stats.json postsyt.json postsrd.json postsig.json poststt.json postsx.json sitemap.xml)
+KEEP=(articles.json prices.json stats.json postsyt.json postsrd.json postsig.json poststt.json postsx.json results.json sitemap.xml)
 
 # 1. copy, skipping live-owned files (tar works everywhere, including machines without rsync)
 EXCLUDES=(); for f in "${KEEP[@]}"; do EXCLUDES+=(--exclude="./$f"); done
