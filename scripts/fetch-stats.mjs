@@ -68,12 +68,12 @@ function social(name, handle, file) {
     likes: likes > 0 ? Math.max(likes, old.likes ?? 0) : old.likes ?? null,
     videos: null, posts,
   };
-  if (isX) row.following = num(manual.xFollowing) ?? old.following ?? null;
+  if (isX) { row.following = num(manual.xFollowing) ?? old.following ?? null; row.reposts = num(manual.xReposts) ?? old.reposts ?? null; }
   else {
     row.karma = num(manual.redditKarma) ?? old.karma ?? null;
     row.postKarma = num(manual.redditPostKarma) ?? old.postKarma ?? null;
     row.commentKarma = num(manual.redditCommentKarma) ?? old.commentKarma ?? null;
-    row.contributions = num(manual.redditContributions) ?? old.contributions ?? null;
+    row.contributions = num(manual.redditContributions) ?? old.contributions ?? null; row.comments = num(manual.redditComments) ?? old.comments ?? null; row.postScore = num(manual.redditPostScore) ?? old.postScore ?? null; row.commentsReceived = num(manual.redditCommentsReceived) ?? old.commentsReceived ?? null;
   }
   return row;
 }
