@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T08:40:05.861Z",
+  "updated": "2026-12-31T08:41:40.695Z",
   "manualAsOf": "2026-12-31",
   "totals": {
     "views": 11765,
@@ -43,7 +43,10 @@
       "karma": 2929,
       "postKarma": 2644,
       "commentKarma": 285,
-      "contributions": 395
+      "contributions": 395,
+      "comments": 326,
+      "postScore": 4429,
+      "commentsReceived": 560
     },
     {
       "platform": "X",
@@ -53,7 +56,8 @@
       "likes": 0,
       "videos": null,
       "posts": 640,
-      "following": 377
+      "following": 377,
+      "reposts": 15
     }
   ]
 }
