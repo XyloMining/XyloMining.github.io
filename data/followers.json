@@ -4,12 +4,16 @@
   "x": 171,
   "xFollowing": 377,
   "xPosts": 640,
+  "xReposts": 15,
   "reddit": 13,
   "redditKarma": 2929,
   "redditPostKarma": 2644,
   "redditCommentKarma": 285,
   "redditPosts": 69,
+  "redditComments": 326,
   "redditContributions": 395,
+  "redditPostScore": 4429,
+  "redditCommentsReceived": 560,
   "asOf": "2026-12-31",
-  "note": "Manual counts (no public API), checked 2026-12-31: Instagram/TikTok/X/Reddit followers, X following+posts (@Xylo_Mining), Reddit karma (post+comment), posts and contributions (u/xylo_mining). Update by hand when they change; fetch-stats.mjs merges these into stats.json."
+  "note": "Manual counts (no public API), checked 2026-12-31: Instagram/TikTok/X/Reddit followers; X following, posts and reposts received (15 reposts across the 11 posts X search returns for min_retweets:1; X likes/views totals are Premium analytics only, so not shown); Reddit karma (post+comment), posts, comments, contributions, total post score and comments received summed over all 69 submitted posts. Update by hand when they change; fetch-stats.mjs merges these into stats.json."
 }
