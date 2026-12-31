@@ -6,6 +6,7 @@ on:
   push:
     paths:
       - scripts/fetch-stats.mjs
+      - data/followers.json
       - .github/workflows/refresh-stats.yml
 permissions:
   contents: write
