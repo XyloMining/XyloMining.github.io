@@ -1,1 +1,15 @@
-{"instagram":4,"tiktok":3,"x":171,"xFollowing":377,"xPosts":640,"reddit":13,"redditKarma":2929,"redditPostKarma":2644,"redditCommentKarma":285,"redditPosts":69,"redditContributions":395,"asOf":"2026-12-31","note":"Manual counts (no public API): Instagram/TikTok/X/Reddit followers, X following+posts (@Xylo_Mining), Reddit karma (post+comment), posts and contributions (u/xylo_mining). Update by hand when they change; fetch-stats.mjs merges these into stats.json."}
+{
+  "instagram": 4,
+  "tiktok": 8,
+  "x": 171,
+  "xFollowing": 377,
+  "xPosts": 640,
+  "reddit": 13,
+  "redditKarma": 2929,
+  "redditPostKarma": 2644,
+  "redditCommentKarma": 285,
+  "redditPosts": 69,
+  "redditContributions": 395,
+  "asOf": "2026-12-31",
+  "note": "Manual counts (no public API), checked 2026-12-31: Instagram/TikTok/X/Reddit followers, X following+posts (@Xylo_Mining), Reddit karma (post+comment), posts and contributions (u/xylo_mining). Update by hand when they change; fetch-stats.mjs merges these into stats.json."
+}
