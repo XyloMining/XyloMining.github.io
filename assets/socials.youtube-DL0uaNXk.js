@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-BkSabwWG.js";import{t}from"./PlatformFeed-N7v_tZGI.js";var n=e(),r=()=>(0,n.jsx)(t,{platform:`YouTube`});export{r as component};
