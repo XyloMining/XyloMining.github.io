@@ -64,8 +64,8 @@ function social(name, handle, file) {
   const likes = sumBy(mine, "likes");
   const row = {
     platform: name, handle, followers,
-    views: views > 0 ? Math.max(views, old.views ?? 0) : old.views ?? null,
-    likes: likes > 0 ? Math.max(likes, old.likes ?? 0) : old.likes ?? null,
+    views: views > 0 ? Math.max(views, old.views ?? 0) : old.views > 0 ? old.views : null,
+    likes: likes > 0 ? Math.max(likes, old.likes ?? 0) : old.likes > 0 ? old.likes : null,
     videos: null, posts,
   };
   if (isX) { row.following = num(manual.xFollowing) ?? old.following ?? null; row.reposts = num(manual.xReposts) ?? old.reposts ?? null; }
