@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T08:41:40.695Z",
+  "updated": "2026-12-31T08:52:04.872Z",
   "manualAsOf": "2026-12-31",
   "totals": {
     "views": 11765,
@@ -52,8 +52,8 @@
       "platform": "X",
       "handle": "@Xylo_Mining",
       "followers": 171,
-      "views": 0,
-      "likes": 0,
+      "views": null,
+      "likes": null,
       "videos": null,
       "posts": 640,
       "following": 377,
