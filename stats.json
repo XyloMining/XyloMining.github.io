@@ -1,11 +1,11 @@
 {
-  "updated": "2027-01-01T20:04:01.310Z",
+  "updated": "2027-01-02T03:13:59.220Z",
   "manualAsOf": "2026-12-31",
   "totals": {
-    "views": 11907,
+    "views": 12071,
     "likes": 112,
     "followers": 198,
-    "videos": 201
+    "videos": 203
   },
   "platforms": [
     {
@@ -20,17 +20,17 @@
       "platform": "TikTok",
       "handle": "@xylo_mining",
       "followers": 8,
-      "views": 9341,
+      "views": 9503,
       "likes": 105,
-      "videos": 81
+      "videos": 82
     },
     {
       "platform": "Instagram",
       "handle": "@xylo_mining",
       "followers": 4,
-      "views": 1990,
+      "views": 1992,
       "likes": 4,
-      "videos": 81
+      "videos": 82
     },
     {
       "platform": "Reddit",
